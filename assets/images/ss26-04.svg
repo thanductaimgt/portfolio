@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="SS26 · LOOK 04 placeholder">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e4dc"/><stop offset="1" stop-color="#d8aa9a"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#g)"/>
+<ellipse cx="400" cy="940" rx="230" ry="22" fill="#000" opacity=".12"/><path d="M360 420 L440 420 C470 560 540 760 590 900 L210 900 C260 760 330 560 360 420 Z" fill="#fbf3ee" opacity=".92"/><path d="M360 420 L440 420 C470 560 540 760 590 900 L210 900 C260 760 330 560 360 420 Z" fill="none" stroke="#141414" stroke-opacity=".25" stroke-width="1.5"/>
+<text x="48" y="72" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#141414" opacity=".7">SS26 · LOOK 04</text>
+<text x="48" y="960" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#141414" opacity=".45">placeholder — replace with your photo</text>
+</svg>

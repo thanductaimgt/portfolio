@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fashion Designer — Portfolio</title>
+  <meta name="description" content="Fashion design portfolio: collections, lookbooks, sketches and technical flats.">
+  <meta name="theme-color" content="#f4f1ec">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="work">
+  <header class="site-header">
+    <a class="brand" href="index.html" data-site="name">Your Name</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="slideshow" id="stage" aria-roledescription="carousel" aria-label="Collections">
+    <button class="zone zone--prev" type="button" tabindex="-1" aria-hidden="true"></button>
+    <button class="zone zone--next" type="button" tabindex="-1" aria-hidden="true"></button>
+    <noscript><p style="padding:2rem">Please enable JavaScript to view the portfolio.</p></noscript>
+  </main>
+
+  <footer class="bar">
+    <ul class="collections" id="collections" aria-label="Collections"></ul>
+    <div class="caption" id="caption" aria-live="polite"></div>
+    <div class="controls">
+      <button type="button" id="prev" aria-label="Previous image">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
+      </button>
+      <span id="counter" aria-hidden="true">01 / 01</span>
+      <button type="button" id="next" aria-label="Next image">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

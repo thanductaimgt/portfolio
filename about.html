@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Fashion Designer Portfolio</title>
+  <meta name="theme-color" content="#f4f1ec">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <header class="site-header">
+    <a class="brand" href="index.html" data-site="name">Your Name</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Work</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page" id="about">
+    <h1>About <em>me</em></h1>
+
+    <div class="split">
+      <figure>
+        <img data-about-portrait alt="Portrait of the designer (placeholder)" width="800" height="1000">
+      </figure>
+
+      <div>
+        <p class="lead" data-about-lead></p>
+        <div class="prose" data-about-prose></div>
+        <ul class="facts" data-about-facts aria-label="Timeline"></ul>
+      </div>
+    </div>
+
+    <p class="site-footer">&copy; <span data-year></span> <span data-site="name"></span>. All rights reserved.</p>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

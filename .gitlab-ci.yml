@@ -1,0 +1,13 @@
+# Deploys the static site to GitLab Pages on every push to the default branch.
+# The site has no build step, so the job only copies the files into public/.
+pages:
+  stage: deploy
+  image: busybox:latest
+  script:
+    - mkdir -p public
+    - cp -r index.html about.html contact.html css js assets public/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

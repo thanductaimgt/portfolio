@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="PATTERN CUTTING placeholder">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe9dd"/><stop offset="1" stop-color="#ddd3bf"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#g)"/>
+<g fill="none" stroke="#7a756d" stroke-width="2" stroke-dasharray="10 6"><path d="M200 220 L420 220 C420 360 340 460 200 520 Z"/><path d="M460 260 L620 260 L620 760 L460 760 Z"/><path d="M200 600 L400 600 L440 860 L200 860 Z"/></g>
+<text x="48" y="72" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#141414" opacity=".7">PATTERN CUTTING</text>
+<text x="48" y="960" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#141414" opacity=".45">placeholder — replace with your photo</text>
+</svg>

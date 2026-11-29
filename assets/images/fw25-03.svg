@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="FW25 · LOOK 03 placeholder">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f3a38"/><stop offset="1" stop-color="#151c1b"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#g)"/>
+<ellipse cx="400" cy="940" rx="230" ry="22" fill="#000" opacity=".12"/><path d="M330 290 L270 330 L240 620 L300 640 L310 900 L490 900 L500 640 L560 620 L530 330 L470 290 C450 330 350 330 330 290 Z" fill="#5f7570" opacity=".92"/><path d="M330 290 L270 330 L240 620 L300 640 L310 900 L490 900 L500 640 L560 620 L530 330 L470 290 C450 330 350 330 330 290 Z" fill="none" stroke="#f4f1ec" stroke-opacity=".25" stroke-width="1.5"/>
+<text x="48" y="72" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#f4f1ec" opacity=".7">FW25 · LOOK 03</text>
+<text x="48" y="960" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#f4f1ec" opacity=".45">placeholder — replace with your photo</text>
+</svg>
